@@ -44,4 +44,4 @@ python table_tasks/fit_policy.py .validation/smoke/dataset.tar .validation/smoke
 
 本候选包含单臂及双臂柔性折衣场景、Vision-BC 数据校验和拟合脚本。AgileX Robotics 提供 PiPER 仿真模型，MuJoCo 提供物理仿真，Newton 提供柔性布料所用网格的来源。
 
-项目自有代码的发布许可证待权利人确认。第三方内容保留各自许可，见[第三方说明](THIRD_PARTY_NOTICES.md)。
+项目自有代码以 [MIT 许可证](LICENSE) 发布。第三方内容保留各自许可，见[第三方说明](THIRD_PARTY_NOTICES.md)。
