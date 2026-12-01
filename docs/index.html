@@ -83,7 +83,7 @@
         <div class="section-heading"><p class="overline">快速开始</p><h2 id="quickstart-title">在 CPU 上跑通训练和导出</h2><p>先用程序生成的小样本验证读取、拟合和导出，再用已有双臂示教训练同一个策略。</p></div>
         <div class="quick-body">
           <!-- quickstart-content:start -->
-          <p>进入源码包根目录，用 Python 执行以下三条命令。</p>
+          <p>源码与示教脚本见<a href="https://github.com/LX745-745/piper-sim-lab">查看源码</a>。进入源码包根目录，用 Python 执行以下三条命令。</p>
           <pre><code>python -m pip install numpy==2.3.5
 python table_tasks/make_smoke_dataset.py .validation/smoke/dataset.tar
 python table_tasks/fit_policy.py .validation/smoke/dataset.tar .validation/smoke/policy --allow-synthetic</code></pre>

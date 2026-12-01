@@ -4,7 +4,7 @@
 
 ![MuJoCo 中的两台 PiPER 机械臂完成折叠，粉色 T 恤留在深色折衣板上](docs/media/dual-fold-result.jpg)
 
-[快速开始](#快速开始) · [流程与输出](docs/workflow.md) · [验证结果](#验证结果) · [第三方来源](THIRD_PARTY_NOTICES.md)
+[查看演示](https://lx745-745.github.io/piper-sim-lab/) · [快速开始](#快速开始) · [流程与输出](docs/workflow.md) · [验证结果](#验证结果) · [第三方来源](THIRD_PARTY_NOTICES.md)
 
 两臂先夹住两边并一起抬布，再交替将两侧向内折，最后松夹、撤离。一次归档回放中，布料最终宽度为 **50.16 mm**，两臂共同抬布 **1.60 秒**。
 
