@@ -1,0 +1,10 @@
+__pycache__/
+*.py[cod]
+.venv/
+.validation/
+.test-deps/
+.provenance-*/
+/vendor/
+table_tasks/runs/
+/FORK_REPORT.md
+/SANITIZATION_REPORT.md
